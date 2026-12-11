@@ -2,6 +2,10 @@
 
 A lightweight Apache JMeter performance test project for checking the availability and response status of a public HTTP endpoint.
 
+## Architecture
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/praveen-as/jmeter_test?utm_source=readme&utm_medium=badge)
+
 ## What this project tests
 
 - Sends an HTTPS `GET` request to `https://octopus.energy/order/solar/`
